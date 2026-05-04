@@ -77,9 +77,8 @@ python src/reconciliation_engine.py
 
 Console output:
 ```
-════════════════════════════════════════════════════════════
   OPS RECONCILIATION MONITOR — RUN SUMMARY
-════════════════════════════════════════════════════════════
+
   Run timestamp      : 2026-04-27 09:14:32
 
   TRADE BREAKS
@@ -98,7 +97,7 @@ Console output:
     [High  ] Large Notional Mismatch — Potential Duplicate     n=  8  Σ=   941,234.00
     [Medium] Price / Quantity Discrepancy                       n= 22  Σ=   389,112.40
     [Low   ] Rounding / FX Conversion                          n= 18  Σ=    92,110.30
-════════════════════════════════════════════════════════════
+
 ```
 
 ---
